@@ -1,0 +1,9 @@
+# Sparse-reward manipulation. Observation = the 25-d 'observation' entry.
+env:
+  kind: gym
+  id: FetchPush-v4
+  robotics: true
+  kwargs: {reward_type: sparse}
+  obs_keys: [observation]
+  success_key: is_success
+  success_mode: final

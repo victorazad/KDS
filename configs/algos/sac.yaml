@@ -1,0 +1,18 @@
+# Soft Actor-Critic
+sac:
+  hidden_dim: 256
+  lr: 3.0e-4
+  batch_size: 256
+  gamma: 0.99
+  tau: 0.005
+  buffer_size: 1000000
+  start_steps: 10000         # uniformly random actions before learning starts
+  kds_warmup_steps: 20000    # steps after start_steps before KDS reweighting activates
+  grad_combine: null         # null | pcgrad | cagrad (gradient-surgery baselines)
+  cagrad_c: 0.5
+
+eipo:                        # only used with trainer: eipo
+  alpha_init: 0.5
+  alpha_lr: 0.001
+  alpha_min: 0.001
+  alpha_max: 10.0

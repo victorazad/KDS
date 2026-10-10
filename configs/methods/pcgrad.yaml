@@ -1,0 +1,4 @@
+# PCGrad: separate extrinsic / intrinsic critics, conflicting actor gradients projected
+bonus: {type: disagreement}
+shaping: {type: naive}
+sac: {grad_combine: pcgrad}

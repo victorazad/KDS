@@ -1,0 +1,3 @@
+# KDS-shaped disagreement: r + beta * w * b
+bonus: {type: disagreement}
+shaping: {type: kds}

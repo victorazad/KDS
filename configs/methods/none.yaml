@@ -1,0 +1,3 @@
+# Base algorithm, no intrinsic reward
+bonus: {type: none}
+shaping: {type: none}

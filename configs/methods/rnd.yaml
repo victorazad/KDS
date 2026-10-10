@@ -1,0 +1,3 @@
+# Naive curiosity: r + beta * b
+bonus: {type: rnd}
+shaping: {type: naive}

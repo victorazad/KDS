@@ -1,0 +1,4 @@
+# EIPO baseline (SAC adaptation), rnd bonus
+trainer: eipo
+bonus: {type: rnd}
+shaping: {type: naive}

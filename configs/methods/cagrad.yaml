@@ -1,0 +1,4 @@
+# CAGrad: separate extrinsic / intrinsic critics, conflict-averse actor gradient (c = 0.5)
+bonus: {type: disagreement}
+shaping: {type: naive}
+sac: {grad_combine: cagrad}

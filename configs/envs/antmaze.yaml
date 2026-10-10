@@ -1,0 +1,9 @@
+# Sparse-reward, goal-conditioned. Observation = 27-d state + 2-d desired goal.
+env:
+  kind: gym
+  id: AntMaze_UMaze-v4
+  robotics: true
+  kwargs: {reward_type: sparse}
+  obs_keys: [observation, desired_goal]
+  success_key: success
+  success_mode: any

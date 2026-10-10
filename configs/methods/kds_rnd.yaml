@@ -1,0 +1,3 @@
+# KDS-shaped rnd: r + beta * w * b
+bonus: {type: rnd}
+shaping: {type: kds}

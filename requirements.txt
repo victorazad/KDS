@@ -1,0 +1,7 @@
+torch==2.14.1
+numpy==2.2.6
+gymnasium[mujoco]==1.4.0
+gymnasium-robotics==1.4.2
+mujoco==3.2.7
+pyyaml==6.0.3
+matplotlib==3.10.9

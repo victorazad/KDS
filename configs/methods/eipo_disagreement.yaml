@@ -1,0 +1,4 @@
+# EIPO baseline (SAC adaptation), disagreement bonus
+trainer: eipo
+bonus: {type: disagreement}
+shaping: {type: naive}

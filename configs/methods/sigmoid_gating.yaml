@@ -1,0 +1,3 @@
+# Sigmoid gating: b * sigmoid(A)
+bonus: {type: disagreement}
+shaping: {type: sigmoid}

@@ -1,0 +1,38 @@
+# Defaults shared by every run. Merge order: base <- algos/<algo> <- envs/<env> <- methods/<method> <- overrides.
+seed: 0
+device: auto                 # auto | cpu | cuda | cuda:1
+threads: 1                   # torch CPU threads (keep 1 when running many jobs in parallel)
+total_steps: 300000          # environment steps (action repeat 2 for DrQ-v2)
+eval_every: 5000
+eval_episodes: 10            # deterministic evaluation episodes
+audit_every: 5000            # how often the Exploration Incompatibility Index is logged
+audit_samples: 2048          # most recent transitions used for the audit (off-policy algorithms)
+out_dir: null
+trainer: default
+
+bonus:
+  type: none                 # none | disagreement | rnd
+  ensemble_size: 5           # P (Table 3)
+  hidden_dim: 256
+  lr: 3.0e-4
+  rnd_embed_dim: 128
+  ppo_epochs: 1              # PPO: passes over each rollout to train the bonus model
+  batch_size: 256            # PPO: bonus-model minibatch size
+
+shaping:
+  type: none                 # none | naive | kds | sigmoid | softmax | threshold
+  beta: 0.1                  # intrinsic weight (Table 3)
+  adaptive_beta: false       # MaxInfoRL-style baseline only
+  adaptive: {target_ratio: 0.1, lr: 0.001}
+
+kds:                         # Table 3
+  tau_A: 0.5
+  tau_b: 0.5
+  eps: 0.05
+  iters: 50
+  delta: 0.05
+  cap: 3.0
+  batch: 256                 # N; on-policy rollouts are split into batches of this size
+  cost: euclidean            # euclidean | uniform (ablation)
+  phi: random_projection     # random_projection | learned (ablation) | identity
+  proj_dim: 32
